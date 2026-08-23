@@ -12,7 +12,6 @@ I'm a Computer Science student focused on building practical full-stack applicat
 - 🚀 Building practical, real-world software projects
 - 🔧 Interested in backend development, databases, APIs, and scalable applications
 - 🤖 Exploring AI-powered applications
-- 🏸 Badminton enthusiast
 
 ## 🛠️ Tech Stack
 
@@ -50,9 +49,9 @@ A deployed full-stack e-commerce platform built with React.js, Node.js, Express.
 - 🤖 AI-powered shopping assistant
 - 🌐 Deployed full-stack application
 
-**🔗 Live Demo:** SmartCart
+🔗 **[Live Demo](https://smartcart-frontend-1hm2.onrender.com/)**
 
-**🔗 Source Code:** SmartCart AI Repository
+🔗 **[Source Code](https://github.com/singhkavyanshu-hash/smartcart-ai)**
 
 ## 📂 Other Projects
 
